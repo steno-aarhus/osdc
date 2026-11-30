@@ -11,7 +11,8 @@ standard.
 
 ### Fix
 
-- :bug: proper assignment of `kont_ans_hovedspec` after tolower in `prepare_lpr3a()` (#598)
+- :bug: proper assignment of `kont_ans_hovedspec` after tolower in
+  `prepare_lpr3a()` (#598)
 
 ## 0.11.3 (2026-06-04)
 
