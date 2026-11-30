@@ -7,6 +7,12 @@ generated based on our commit messages that follow the
 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 standard.
 
+## 0.11.4 (2026-11-30)
+
+### Fix
+
+- :bug: proper assignment of `kont_ans_hovedspec` after tolower in `prepare_lpr3a()` (#598)
+
 ## 0.11.3 (2026-06-04)
 
 ### Fix
