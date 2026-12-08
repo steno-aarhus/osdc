@@ -186,7 +186,7 @@
 <span><span class="co">#&gt; Not:    fabricatr::draw_categorical(N = N, prob = c(0.2, 0.8), category_labels = c("Ja", "Nej"))</span></span>
 <span><span class="co">#&gt; This warning is displayed once per session.</span></span>
 <span><span class="co">#&gt; duckdb keeps downloaded extensions and secrets in a temporary directory:</span></span>
-<span><span class="co">#&gt; ℹ /tmp/RtmpKIniEw/duckdb</span></span>
+<span><span class="co">#&gt; ℹ /tmp/Rtmp97jwrM/duckdb</span></span>
 <span><span class="co">#&gt; This is removed when the R session ends.</span></span>
 <span><span class="co">#&gt; • Extensions are re-downloaded each session.</span></span>
 <span><span class="co">#&gt; • Secrets are lost.</span></span>
@@ -228,20 +228,19 @@
 <span></span>
 <span><span class="va">classified_diabetes</span></span>
 <span><span class="co">#&gt; # A query:  ?? x 5</span></span>
-<span><span class="co">#&gt; # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpKIniEw/duckplyr/duckplyr1c0a6868e6db.duckdb]</span></span>
+<span><span class="co">#&gt; # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/Rtmp97jwrM/duckplyr/duckplyr1f835fe6be8.duckdb]</span></span>
 <span><span class="co">#&gt;    pnr          stable_inclusion_date raw_inclusion_date has_t1d has_t2d</span></span>
 <span><span class="co">#&gt;    &lt;chr&gt;        &lt;date&gt;                &lt;date&gt;             &lt;lgl&gt;   &lt;lgl&gt;  </span></span>
-<span><span class="co">#&gt;  1 509234825308 2025-06-16            2025-06-16         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  2 563939433678 2021-08-30            2021-08-30         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  3 732715981647 2016-12-19            2016-12-19         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  4 832930643212 2017-04-25            2017-04-25         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  5 706974528463 2016-05-09            2016-05-09         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  6 409442575549 2014-03-03            2014-03-03         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  7 483846773405 2025-12-16            2025-12-16         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  8 240771768588 2016-09-05            2016-09-05         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  1 732715981647 2016-12-19            2016-12-19         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  2 815676599080 2018-08-02            2018-08-02         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  3 625055504854 2013-09-24            2013-09-24         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  4 706974528463 2010-11-01            2010-11-01         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  5 138087805822 2017-01-09            2017-01-09         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  6 409442575549 2025-12-15            2025-12-15         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  7 899318882509 2024-01-22            2024-01-22         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  8 240771768588 2016-09-19            2016-09-19         FALSE   TRUE   </span></span>
 <span><span class="co">#&gt;  9 298944792608 2012-09-17            2012-09-17         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt; 10 498989088479 2015-06-15            2015-06-15         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt; 11 577669327765 2014-10-06            2014-10-06         FALSE   TRUE</span></span></code></pre></div>
+<span><span class="co">#&gt; 10 498989088479 2007-11-12            2007-11-12         FALSE   TRUE</span></span></code></pre></div>
 </div>
 <p>As seen above, this returns a DuckDB table with the individuals classified as having either T1D or T2D along with the date of the classification. Each of the columns in the output is explained in <a href="#sec-understanding-the-output" class="quarto-xref">Section 2.5.1</a> below.</p>
 </section><section class="level3"><h3 id="step-5-optional-collect-the-results-into-r">Step 5 (optional): Collect the results into R<a class="anchor" aria-label="anchor" href="#step-5-optional-collect-the-results-into-r"></a>
@@ -253,22 +252,21 @@
 <span>  <span class="fu">dplyr</span><span class="fu">::</span><span class="fu"><a href="https://dplyr.tidyverse.org/reference/compute.html" class="external-link">collect</a></span><span class="op">(</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">classified_diabetes</span></span>
-<span><span class="co">#&gt; # A tibble: 11 × 5</span></span>
+<span><span class="co">#&gt; # A tibble: 10 × 5</span></span>
 <span><span class="co">#&gt;    pnr          stable_inclusion_date raw_inclusion_date has_t1d has_t2d</span></span>
 <span><span class="co">#&gt;    &lt;chr&gt;        &lt;date&gt;                &lt;date&gt;             &lt;lgl&gt;   &lt;lgl&gt;  </span></span>
-<span><span class="co">#&gt;  1 509234825308 2025-06-16            2025-06-16         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  2 563939433678 2021-08-30            2021-08-30         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  3 732715981647 2016-12-19            2016-12-19         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  4 832930643212 2017-04-25            2017-04-25         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  5 706974528463 2016-05-09            2016-05-09         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  6 409442575549 2014-03-03            2014-03-03         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  7 483846773405 2025-12-16            2025-12-16         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt;  8 240771768588 2016-09-05            2016-09-05         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  1 732715981647 2016-12-19            2016-12-19         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  2 815676599080 2018-08-02            2018-08-02         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  3 625055504854 2013-09-24            2013-09-24         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  4 706974528463 2010-11-01            2010-11-01         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  5 138087805822 2017-01-09            2017-01-09         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  6 409442575549 2025-12-15            2025-12-15         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  7 899318882509 2024-01-22            2024-01-22         FALSE   TRUE   </span></span>
+<span><span class="co">#&gt;  8 240771768588 2016-09-19            2016-09-19         FALSE   TRUE   </span></span>
 <span><span class="co">#&gt;  9 298944792608 2012-09-17            2012-09-17         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt; 10 498989088479 2015-06-15            2015-06-15         FALSE   TRUE   </span></span>
-<span><span class="co">#&gt; 11 577669327765 2014-10-06            2014-10-06         FALSE   TRUE</span></span></code></pre></div>
+<span><span class="co">#&gt; 10 498989088479 2007-11-12            2007-11-12         FALSE   TRUE</span></span></code></pre></div>
 </div>
-<p>Now, we can see that with the simulated data, 11 individuals are classified as having diabetes.</p>
+<p>Now, we can see that with the simulated data, 10 individuals are classified as having diabetes.</p>
 <section class="level4"><h4 id="sec-understanding-the-output">Understanding the output<a class="anchor" aria-label="anchor" href="#sec-understanding-the-output"></a>
 </h4>
 <p>The output is a table with one row per classified individual and five columns:</p>
