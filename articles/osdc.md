@@ -106,7 +106,7 @@ register_data <- registers() |>
 #> Not:    fabricatr::draw_categorical(N = N, prob = c(0.2, 0.8), category_labels = c("Ja", "Nej"))
 #> This warning is displayed once per session.
 #> duckdb keeps downloaded extensions and secrets in a temporary directory:
-#> ℹ /tmp/Rtmp97jwrM/duckdb
+#> ℹ /tmp/RtmpX9Fp5F/duckdb
 #> This is removed when the R session ends.
 #> • Extensions are re-downloaded each session.
 #> • Secrets are lost.
@@ -164,7 +164,7 @@ classified_diabetes <- classify_diabetes(
 
 classified_diabetes
 #> # A query:  ?? x 5
-#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/Rtmp97jwrM/duckplyr/duckplyr1f835fe6be8.duckdb]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpX9Fp5F/duckplyr/duckplyr20713a78031a.duckdb]
 #>    pnr          stable_inclusion_date raw_inclusion_date has_t1d has_t2d
 #>    <chr>        <date>                <date>             <lgl>   <lgl>  
 #>  1 732715981647 2016-12-19            2016-12-19         FALSE   TRUE   
