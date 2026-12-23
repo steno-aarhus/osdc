@@ -41,3 +41,11 @@ test_that("padded integers for given length and n are always the same", {
   expected <- c("469", "937")
   expect_equal(actual, expected)
 })
+
+test_that("all registers can be simulated without warnings", {
+  rlang::local_options(rlib_warning_verbosity = "verbose")
+  expect_no_warning(
+    simulated_registers <- simulate_registers(names(registers()), n = 10)
+  )
+  expect_named(simulated_registers, names(registers()), ignore.order = TRUE)
+})

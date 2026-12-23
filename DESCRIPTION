@@ -31,7 +31,7 @@ Imports:
     dplyr (>= 1.2.0),
     dbplyr (>= 2.5.1),
     duckplyr (>= 1.2.1),
-    fabricatr,
+    fabricatr (>= 2.0.0),
     lifecycle,
     lubridate (>= 1.9.5),
     purrr (>= 1.2.1),
