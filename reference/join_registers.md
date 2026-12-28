@@ -49,17 +49,17 @@ join_registers(list(
 #>    pnr          date       is_primary_diagnosis is_diabetes_code is_t1d_code
 #>    <chr>        <date>     <lgl>                <lgl>            <lgl>      
 #>  1 466460062483 1990-07-31 FALSE                TRUE             TRUE       
-#>  2 976025036207 1978-04-19 FALSE                TRUE             FALSE      
-#>  3 481308509913 1983-11-06 FALSE                TRUE             FALSE      
+#>  2 976025036207 1992-08-09 TRUE                 TRUE             FALSE      
+#>  3 481308509913 1990-08-14 FALSE                TRUE             FALSE      
 #>  4 736038118634 2025-07-06 TRUE                 FALSE            FALSE      
 #>  5 751256871567 1977-02-18 FALSE                FALSE            FALSE      
 #>  6 374324771385 2023-08-08 FALSE                TRUE             FALSE      
 #>  7 600867655198 2009-08-31 FALSE                FALSE            FALSE      
-#>  8 237592816990 2002-04-24 TRUE                 FALSE            FALSE      
-#>  9 254251768597 2014-11-20 FALSE                TRUE             TRUE       
-#> 10 298722067346 2008-10-11 TRUE                 FALSE            FALSE      
-#> 11 863502458498 1999-03-10 FALSE                FALSE            FALSE      
-#> 12 752896932129 2008-11-15 TRUE                 FALSE            FALSE      
+#>  8 237592816990 1982-01-17 TRUE                 FALSE            FALSE      
+#>  9 254251768597 1999-09-20 FALSE                TRUE             TRUE       
+#> 10 298722067346 2000-11-27 TRUE                 FALSE            FALSE      
+#> 11 863502458498 1982-12-06 FALSE                FALSE            FALSE      
+#> 12 752896932129 1977-10-11 TRUE                 FALSE            FALSE      
 #> # ℹ 4 more variables: is_t2d_code <lgl>, is_endocrinology_dept <lgl>,
 #> #   is_medical_dept <lgl>, is_pregnancy_code <lgl>
 join_registers(list(register_data$sysi, register_data$sssy))

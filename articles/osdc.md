@@ -106,7 +106,7 @@ register_data <- registers() |>
 #> Not:    fabricatr::draw_categorical(N = N, prob = c(0.2, 0.8), category_labels = c("Ja", "Nej"))
 #> This warning is displayed once per session.
 #> duckdb keeps downloaded extensions and secrets in a temporary directory:
-#> ℹ /tmp/RtmpX9Fp5F/duckdb
+#> ℹ /tmp/RtmpqsCOd2/duckdb
 #> This is removed when the R session ends.
 #> • Extensions are re-downloaded each session.
 #> • Secrets are lost.
@@ -164,17 +164,17 @@ classified_diabetes <- classify_diabetes(
 
 classified_diabetes
 #> # A query:  ?? x 5
-#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1020-azure:R 4.6.2//tmp/RtmpX9Fp5F/duckplyr/duckplyr20713a78031a.duckdb]
+#> # Database: DuckDB 2.0.1 [unknown@Linux 7.0.0-1024-azure:R 4.6.2//tmp/RtmpqsCOd2/duckplyr/duckplyr1bfa5c6664e3.duckdb]
 #>    pnr          stable_inclusion_date raw_inclusion_date has_t1d has_t2d
 #>    <chr>        <date>                <date>             <lgl>   <lgl>  
 #>  1 732715981647 2016-12-19            2016-12-19         FALSE   TRUE   
-#>  2 815676599080 2018-08-02            2018-08-02         FALSE   TRUE   
-#>  3 625055504854 2013-09-24            2013-09-24         FALSE   TRUE   
-#>  4 706974528463 2010-11-01            2010-11-01         FALSE   TRUE   
-#>  5 138087805822 2017-01-09            2017-01-09         FALSE   TRUE   
+#>  2 815676599080 2016-11-01            2016-11-01         FALSE   TRUE   
+#>  3 625055504854 2014-04-29            2014-04-29         FALSE   TRUE   
+#>  4 706974528463 2008-02-04            2008-02-04         FALSE   TRUE   
+#>  5 138087805822 2023-05-09            2023-05-09         FALSE   TRUE   
 #>  6 409442575549 2025-12-15            2025-12-15         FALSE   TRUE   
 #>  7 899318882509 2024-01-22            2024-01-22         FALSE   TRUE   
-#>  8 240771768588 2016-09-19            2016-09-19         FALSE   TRUE   
+#>  8 240771768588 2012-05-14            2012-05-14         FALSE   TRUE   
 #>  9 298944792608 2012-09-17            2012-09-17         FALSE   TRUE   
 #> 10 498989088479 2007-11-12            2007-11-12         FALSE   TRUE
 ```
@@ -201,13 +201,13 @@ classified_diabetes
 #>    pnr          stable_inclusion_date raw_inclusion_date has_t1d has_t2d
 #>    <chr>        <date>                <date>             <lgl>   <lgl>  
 #>  1 732715981647 2016-12-19            2016-12-19         FALSE   TRUE   
-#>  2 815676599080 2018-08-02            2018-08-02         FALSE   TRUE   
-#>  3 625055504854 2013-09-24            2013-09-24         FALSE   TRUE   
-#>  4 706974528463 2010-11-01            2010-11-01         FALSE   TRUE   
-#>  5 138087805822 2017-01-09            2017-01-09         FALSE   TRUE   
+#>  2 815676599080 2016-11-01            2016-11-01         FALSE   TRUE   
+#>  3 625055504854 2014-04-29            2014-04-29         FALSE   TRUE   
+#>  4 706974528463 2008-02-04            2008-02-04         FALSE   TRUE   
+#>  5 138087805822 2023-05-09            2023-05-09         FALSE   TRUE   
 #>  6 409442575549 2025-12-15            2025-12-15         FALSE   TRUE   
 #>  7 899318882509 2024-01-22            2024-01-22         FALSE   TRUE   
-#>  8 240771768588 2016-09-19            2016-09-19         FALSE   TRUE   
+#>  8 240771768588 2012-05-14            2012-05-14         FALSE   TRUE   
 #>  9 298944792608 2012-09-17            2012-09-17         FALSE   TRUE   
 #> 10 498989088479 2007-11-12            2007-11-12         FALSE   TRUE
 ```
